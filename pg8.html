@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookie Surprises - A Web Game</title>
+
+    <link rel="icon" type="image/x-icon" href="linearburnbow.png">
+
+    <style>
+
+        /* BACKGROUND */
+
+        body {
+            background-image: url('cookiebkg.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            font-family: Georgia, serif;
+        }
+
+        /* SANTA CURSOR */
+
+        * {
+            cursor: url('https://cdn.cursors-4u.net/previews/santa-s-hat-2a69c688-32.webp') 32 32, auto !important;
+            box-sizing: border-box;
+        }
+
+        /* RED HEADING */
+
+        .red-heading {
+            color: red;
+        }
+
+        /* BEVERAGE LAYOUT */
+
+        .drink-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .drink-option {
+            width: 250px;
+            text-align: center;
+        }
+
+        .drink-option img {
+            width: 250px;
+            height: 180px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* MOBILE SCREEN */
+
+        @media screen and (max-width: 650px) {
+            .drink-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- RED WARNING HEADING -->
+
+    <h1 class="red-heading">There is no tea in the cabinet!!</h1>
+
+    <h2>Choose your alternate beverage</h2>
+
+
+    <div class="drink-container">
+
+        <!-- SODA -->
+
+        <div class="drink-option">
+
+            <a href="pg10.html">
+                <img src="soda.png" alt="Soda">
+            </a>
+
+            <h2>Soda</h2>
+
+        </div>
+
+
+        <!-- WINE -->
+
+        <div class="drink-option">
+
+            <a href="pg12.html">
+                <img src="wine.png" alt="Wine">
+            </a>
+
+            <h2>Wine</h2>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

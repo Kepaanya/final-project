@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookie Surprises - A Web Game</title>
+
+    <link rel="icon" type="image/x-icon" href="linearburnbow.png">
+
+    <style>
+
+        /* BACKGROUND */
+
+        body {
+            background-image: url('cookiebkg.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            font-family: Georgia, serif;
+        }
+
+        /* SANTA CURSOR */
+
+        * {
+            cursor: url('https://cdn.cursors-4u.net/previews/santa-s-hat-2a69c688-32.webp') 32 32, auto !important;
+            box-sizing: border-box;
+        }
+
+        /* DRINK IMAGE LAYOUT */
+
+        .drink-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .drink-option {
+            width: 250px;
+            text-align: center;
+        }
+
+        .drink-option img {
+            width: 200px;
+            height: 150px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* MOBILE SCREEN */
+
+        @media screen and (max-width: 700px) {
+            .drink-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Choose your beverage</h1>
+
+    <div class="drink-container">
+
+        <!-- MILK -->
+
+        <div class="drink-option">
+
+            <a href="pg11.html">
+                <img src="milk.png" alt="Milk">
+            </a>
+
+            <h2>Milk</h2>
+
+        </div>
+
+
+        <!-- HOT COCOA -->
+
+        <div class="drink-option">
+
+            <a href="pg9.html">
+                <img src="hotcocoa.png" alt="Hot Cocoa">
+            </a>
+
+            <h2>Hot Cocoa</h2>
+
+        </div>
+
+
+        <!-- TEA -->
+
+        <div class="drink-option">
+
+            <a href="pg8.html">
+                <img src="tea.png" alt="Tea">
+            </a>
+
+            <h2>Tea</h2>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

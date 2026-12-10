@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookie Surprises - A Web Game</title>
+
+    <link rel="icon" type="image/x-icon" href="linearburnbow.png">
+
+    <style>
+
+        /* GENERAL PAGE STYLING */
+
+        * {
+            box-sizing: border-box;
+
+            cursor: url('https://cdn.cursors-4u.net/previews/santa-s-hat-2a69c688-32.webp') 32 32, auto !important;
+        }
+
+        body {
+            background-image: url('cookiebkg.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            font-family: Georgia, serif;
+        }
+
+        /* MAIN HEADING */
+
+        h1 {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        /* START BUTTON */
+
+        .center-img {
+            display: block;
+            margin: 20px auto;
+            width: 400px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* INFORMATION IMAGES */
+
+        .row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 20px auto;
+        }
+
+        .column {
+            padding: 5px;
+        }
+
+        .column img {
+            display: block;
+            width: 300px;
+            max-width: 100%;
+            height: 220px;
+            object-fit: contain;
+        }
+
+        /* MOBILE SCREEN */
+
+        @media screen and (max-width: 650px) {
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .row {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .column img {
+                width: 280px;
+                height: auto;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- WELCOME HEADING -->
+
+    <h1>Welcome to the Cookie Surprises Interactive Web-Game!</h1>
+
+
+    <!-- START GAME BUTTON -->
+
+    <a href="pg2.html">
+
+        <img
+            src="Startbutton.png"
+            alt="Click here to start the game"
+            class="center-img"
+        >
+
+    </a>
+
+
+    <!-- INSTRUCTIONS HEADING -->
+
+    <h2>Click to Start / View</h2>
+
+
+    <!-- DESCRIPTION AND INSTRUCTIONS IMAGES -->
+
+    <div class="row">
+
+        <!-- GAME DESCRIPTION -->
+
+        <div class="column">
+
+            <img
+                src="descbow.png"
+                alt="Game Description"
+                onclick="alert('Hello! This is an interactive web decision game. You are a kid on Christmas who hears Santa Claus coming down your chimney. You want to prepare cookies and a drink for Santa to get more gifts.')"
+            >
+
+        </div>
+
+
+        <!-- GAME INSTRUCTIONS -->
+
+        <div class="column">
+
+            <img
+                src="inscrucbow.png"
+                alt="Game Instructions"
+                onclick="alert('Choose a cookie option. Then choose a drink option. Different combinations yield different results.')"
+            >
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

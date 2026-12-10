@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cookie Surprises - A Web Game</title>
+
+    <link rel="icon" type="image/x-icon" href="linearburnbow.png">
+
+    <style>
+
+        /* BACKGROUND */
+
+        body {
+            background-image: url('cookiebkg.png');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            font-family: Georgia, serif;
+        }
+
+        /* SANTA CURSOR */
+
+        * {
+            cursor: url('https://cdn.cursors-4u.net/previews/santa-s-hat-2a69c688-32.webp') 32 32, auto !important;
+            box-sizing: border-box;
+        }
+
+        /* COOKIE IMAGE LAYOUT */
+
+        .cookie-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .cookie-option {
+            width: 300px;
+            text-align: center;
+        }
+
+        .cookie-option img {
+            width: 300px;
+            height: 300px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* MOBILE SCREEN */
+
+        @media screen and (max-width: 700px) {
+            .cookie-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Choose your cookie for Santa Claus!</h1>
+
+    <div class="cookie-container">
+
+        <!-- CHOCOLATE CHIP COOKIE -->
+
+        <div class="cookie-option">
+
+            <a href="pg3.html">
+                <img src="chocchip.png" alt="Chocolate Chip Cookie">
+            </a>
+
+            <h2>Chocolate Chip</h2>
+
+        </div>
+
+
+        <!-- OATMEAL RAISIN COOKIE -->
+
+        <div class="cookie-option">
+
+            <a href="pg5.html">
+                <img src="oatraisin.png" alt="Oatmeal Raisin Cookie">
+            </a>
+
+            <h2>Oatmeal Raisin </h2>
+
+        </div>
+
+
+        <!-- SUGAR COOKIE -->
+
+        <div class="cookie-option">
+
+            <a href="pg7.html">
+                <img src="sugarcookie.png" alt="Sugar Cookie">
+            </a>
+
+            <h2>Sugar Cookie</h2>
+
+
+        </div>
+
+    </div>
+
+</body>
+</html>
